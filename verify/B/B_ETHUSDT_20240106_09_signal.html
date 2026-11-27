@@ -17,7 +17,7 @@ header .sub{color:var(--muted);font-size:12px}
 .help{position:absolute;right:62px;top:6px;font-size:11px;color:var(--muted);z-index:2;pointer-events:none}
 footer{padding:0 14px 8px;color:var(--muted);font-size:11px}
 </style></head><body>
-<header><h1>ETHUSDT B 신호 시점 2024-01-06 09:00 KST</h1><div class="sub">B 신호 2024-01-06 09:00 가격 2268.92 | 첫 골든크로스 | BTC 44,145.3</div></header>
+<header><h1>ETHUSDT B 신호 시점 2024-01-06 09:00 KST</h1><div class="sub">B 신호 2024-01-06 09:00 가격 2268.92 | 규칙 v7 | 첫 골든크로스 | BTC 44,145.3</div></header>
 <div class="grid" id="grid"></div>
 <footer>휠 = 확대/축소 · 드래그 = 이동 · 더블클릭 = 처음 화면 · 시간은 KST · 수평선: 청록 긴 점선=진입가, 연빨강 점선=손절, 연초록 점선=익절1·익절2, 노랑 점선=청산가, 분홍 점선=A 트리거 가격 | 세로 점선 = 신호/트리거/B1/골든크로스/진입/익절1/청산 | 실선: MA5 노랑·MA10 빨강·MA20 파랑·MA50 초록·MA200 자주, BB2 주황·BB3 흰색</footer>
 <script>
@@ -156,3 +156,5 @@ document.querySelectorAll("canvas").forEach(function(cv){
   cv.addEventListener("touchend",function(e){if(e.touches.length===0){if(mode==="pan")fire("mouseup",0,0,window);mode=null;st=null;}},{passive:false});
 });})();</script>
 </body></html>
+
+<!--rule:v7-->
